@@ -1,6 +1,6 @@
 #  CodeLens Pro 
 
-**CodeLens Pro** is a premium, developer-centric code review and benchmarking platform. It elevates static code analysis into an interactive visual environment featuring split diff views, static complexity indexes, and client-side sandboxed benchmarking.
+**CodeLens Pro** is a premium, developer-centric code review and benchmarking platform. It elevates static code analysis into an interactive visual environment featuring split diff views and complexity indexes.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![Flask](https://img.shields.io/badge/Flask-3.0-black)
